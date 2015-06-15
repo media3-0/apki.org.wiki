@@ -20,6 +20,7 @@ Aby rozpocząć zabawę z vagrantem należy na hoście zainstalować 2 rzeczy:
 
 Gdy już mamy zainstalowane wszystkie zależności możemy zająć się instalacją maszyny. W tym celu za pomocą konsoli wchodzimy do katalogu naszego projektu (tam gdzie znajdują się pliki *Vagrantfile* oraz *Cheffile*) po czym wykonujemy następujące polecenia:
 
+- `gem install certified` - jest to wymóg przy instalacji chefa na systemie Windows. Jeżeli ktoś korzysta z innego systemu i bardzo chce pominąć tego gema to wystarczy usunąć linię `require 'certified'` z pliku Cheffile i może pominąć tą instalację
 - `librarian-chef install` - instaluje nam wszystkie zależności które sprecyzowaliśmy w pliku Cheffile
 - `vagrant up` - przy pierwszym wykonaniu pobiera maszynę wirtualną, uruchamia ją i wykonuje provision, czyli instalację i konfigurację wszystkich zależności. Natomiast przy następnych wykonaniach to polecenie uruchamia nam vagranta do pracy
 
