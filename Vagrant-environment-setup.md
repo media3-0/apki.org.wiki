@@ -13,9 +13,10 @@ Cheffile jest to plik mówiący gemowi *librarian-chef* jakie zależności chcem
 
 ## Instalacja vagranta na hoście
 
-Aby rozpocząć zabawę z vagrantem należy na hoście zainstalować 2 rzeczy:
+Aby rozpocząć zabawę z vagrantem należy na hoście zainstalować 3 rzeczy:
 
 - Vagrant - na oficjalnej stronce [vagrantup](https://www.vagrantup.com/downloads.html) są przygotowane instalatory na wszystkie systemy operacyjne
+- VirtualBox - wystarczy pobrać przygotowaną instalkę dla naszego systemu z oficjalnej strony [Oracle VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 - ruby oraz gem librarian-chef. W przypadku systemów windows instalacja tego gemu wymaga od nas instalacji tzw devkita do kompilacji gemów. Konfiguracja devkita na tym systemie jest dość problematyczna i nie będę się na niej skupiać. Więcej informacji na ten temat można znaleźć pod linkiem [instalacja devkit windows](https://github.com/oneclick/rubyinstaller/wiki/Development-Kit). W przypadku systemów MacOS lub linux jedyne co musimy zrobić to zainstalować ruby (poprzez wbudowany system np: *apt-get* lub *homebrew*. Można także skorzystać z rbenv lub rvm). Po tej instalacji polecenie `gem install librarian-chef` załatwi za nas całą pracę związaną z konfiguracją devkitu i kompilacją gema
 
 Gdy już mamy zainstalowane wszystkie zależności możemy zająć się instalacją maszyny. W tym celu za pomocą konsoli wchodzimy do katalogu naszego projektu (tam gdzie znajdują się pliki *Vagrantfile* oraz *Cheffile*) po czym wykonujemy następujące polecenia:
